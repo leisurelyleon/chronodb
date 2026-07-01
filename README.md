@@ -45,7 +45,7 @@ cargo test
 cargo run -p chronodb-cli -- demo
 
 # Query a range with a window and aggregation
-cargo run -p chronodb-cli -- query --series cpu --from 0 --to 600 --window 60 --agg avg data.wal
+cargo run -p chronodb-cli -- query --series cpu --from 0 --to 600 --window 60 --agg avg --wal data.wal
 ```
 
 ## License
